@@ -9,16 +9,16 @@ directly.
 
 # Past vulnerabilities
 
- * [GHSA-jmrh-hxvj-p42g][]: heap out-of-bound read in `liblldpctl`
-   when displaying an LLDP-MED location or a chassis or port ID with
-   the address subtype. A remote device can send a malformed LLDP-MED
-   location or address and the client reading it may crash or display
-   bytes from its own memory. The `lldpd` daemon is not affected. For
-   LLDP-MED locations, `lldpcli` is not affected either, only
-   third-party programs using `liblldpctl` to read the location keys.
-   For chassis and port IDs, `lldpcli` is affected. These bugs have
-   been fixed in commits [587da0859d85][] and [f39254f3ef37][] and in
-   version 1.0.23. They have been discovered by [Ali Firas][].
+ * [CVE-2026-132049][GHSA-jmrh-hxvj-p42g]: heap out-of-bound read in
+   `liblldpctl` when displaying an LLDP-MED location or a chassis or port ID
+   with the address subtype. A remote device can send a malformed LLDP-MED
+   location or address and the client reading it may crash or display bytes from
+   its own memory. The `lldpd` daemon is not affected. For LLDP-MED locations,
+   `lldpcli` is not affected either, only third-party programs using
+   `liblldpctl` to read the location keys. For chassis and port IDs, `lldpcli`
+   is affected. These bugs have been fixed in commits [587da0859d85][] and
+   [f39254f3ef37][] and in version 1.0.23. They have been discovered by [Ali
+   Firas][].
 
  * [CVE-2026-46433][]: heap out-of-bound read when decapsulating VLAN. This
    vulnerability affects the parser, which is run in an unprivileged and
